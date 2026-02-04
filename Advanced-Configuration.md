@@ -6,7 +6,6 @@
 
 1.  **Search** for the Unified Contacts Backend **App Registration**
 
-
 <img alt="Azure Portal with the Unified Contacts AppRegistrations" src="https://github.com/user-attachments/assets/3e448b4e-9061-4f48-b974-7fd32064f28a" />
 
 
