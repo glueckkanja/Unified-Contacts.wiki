@@ -63,7 +63,7 @@ This will invoke the ARM-deployment-template that is pre-populated with default 
 
 To start with the deployment, follow our setup instructions:
 
-[Deployment Guide](#deployment-of-azure-resources)
+[Deployment Guide](#run-the-deployment-template)
 
 ## Step 2: Custom Domain
 
@@ -134,7 +134,7 @@ By default, any account from the tenant can access the Unified Contacts Backend.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3c1b8c5f-0cd1-4222-9375-3beaa85cfc85" />
 
- 3. Acknowledge the dialogue, navigate to the **Teams Manifest** tab, adapt the manifest to your preferences, click **Save** and then **Upload**. If you have configured a **custom domain**, remeber to **override** the **Api Domain** in the manifest. **Uploading the manifest** **might take a few moments**. 
+ 3. Acknowledge the dialogue, navigate to the **Teams Manifest** tab, adapt the manifest to your preferences, click **Save** and then **Upload**. If you have configured a **custom domain**, remember to **override** the **Api Domain** in the manifest. **Uploading the manifest** **might take a few moments**. 
 
  Please note: You can even change the display name of the app that will appear under the icon in the end-users' Teams client.
 
@@ -167,35 +167,37 @@ This document shows how to make the UnifiedContactsPS PowerShell module availabl
 ## Prepare the module locally
 Compress the module folder into a zip file for upload:
 
-```
+```powershell
 Compress-Archive -Path .\UnifiedContactsPS -DestinationPath UnifiedContactsPS.zip -Force
 ```
 
 ## Method A - Upload directly from the portal (recommended)
 1. Open the Azure Portal and launch Cloud Shell → choose PowerShell.
-2. Click the Upload/Download (↑↓) icon in the Cloud Shell toolbar and upload `UnifiedContactsPS.zip`.
+2. Click the Upload/Download (↑↓) icon in the Cloud Shell toolbar and upload `UnifiedContactsPS.zip`. The file is placed in `$HOME`.
 3. In Cloud Shell run:
 
-    ### Create persistent module path
-    ```
-    New-Item -ItemType Directory -Force -Path $HOME/Documents/PowerShell/Modules
-    ```
+    ```powershell
+    # Create the persistent user module path
+    $modulesRoot = "$HOME/.local/share/powershell/Modules"
+    New-Item -ItemType Directory -Force -Path $modulesRoot | Out-Null
 
-    ### Unzip into the persistent modules folder
-    ```
-    Expand-Archive -Path "$HOME/UnifiedContactsPS.zip" -DestinationPath "$HOME/Documents/PowerShell/Modules"
-    ```
+    # Unzip into the module path and remove the uploaded zip
+    Expand-Archive -Path "$HOME/UnifiedContactsPS.zip" -DestinationPath $modulesRoot -Force
+    Remove-Item "$HOME/UnifiedContactsPS.zip"
 
-    ### Import and verify
-    ```
-    Import-Module UnifiedContactsPS
-    Get-Module -ListAvailable | Where-Object { $_.Name -eq 'UnifiedContactsPS' }
-    ```
+    # Install dependency
+    Install-Module AzTable
 
+    # Import and verify
+    Import-Module UnifiedContactsPS -Force
+    Get-Command -Module UnifiedContactsPS
+    ```
 
 > [!NOTE]
-> - Files under $HOME persist across Cloud Shell sessions because $HOME is mounted on an Azure Files share.
-> - If your zip contains versioned subfolders (e.g. UnifiedContactsPS/1.0.0/), PowerShell will find the module automatically.
+> - `$HOME/.local/share/powershell/Modules` is the default user module path of PowerShell on Linux (Cloud Shell) and is part of `$PSModulePath`, so the module is found automatically.
+> - Files under `$HOME` persist across Cloud Shell sessions because `$HOME` is stored on the Azure Files share attached to Cloud Shell.
+> - If your zip contains versioned subfolders (e.g. `UnifiedContactsPS/1.0.0/`), PowerShell will find the module automatically.
+> - `-Force` on `Expand-Archive` overwrites an existing version of the module, so the same commands can be used to update the module.
 
 
 ## Method B - Upload to storage and download in Cloud Shell
@@ -203,40 +205,44 @@ Compress-Archive -Path .\UnifiedContactsPS -DestinationPath UnifiedContactsPS.zi
 2. Get a blob URL or SAS URL.
 3. In Cloud Shell run:
 
-    ```
+    ```powershell
     Invoke-WebRequest -Uri "<SAS_URL>" -OutFile "$HOME/UnifiedContactsPS.zip"
     ```
 
-    ```
-    New-Item -ItemType Directory -Force -Path $HOME/Documents/PowerShell/Modules
-    Expand-Archive -Path "$HOME/UnifiedContactsPS.zip" -DestinationPath "$HOME/Documents/PowerShell/Modules"
-    ```
+    ```powershell
+    $modulesRoot = "$HOME/.local/share/powershell/Modules"
+    New-Item -ItemType Directory -Force -Path $modulesRoot | Out-Null
 
-    ```
-    Import-Module UnifiedContactsPS
-    Get-Module -ListAvailable | Where-Object { $_.Name -eq 'UnifiedContactsPS' }
+    Expand-Archive -Path "$HOME/UnifiedContactsPS.zip" -DestinationPath $modulesRoot -Force
+    Remove-Item "$HOME/UnifiedContactsPS.zip"
+
+    Install-Module AzTable
+
+    Import-Module UnifiedContactsPS -Force
+    Get-Command -Module UnifiedContactsPS
     ```
 
 ## Verify and use
 - List commands exported by the module:
 
-    ```
+    ```powershell
     Get-Command -Module UnifiedContactsPS
     ```
 
 - During development, remove and re-import:
 
-    ```
+    ```powershell
     Remove-Module UnifiedContactsPS -ErrorAction SilentlyContinue
-    Import-Module "$HOME/Documents/PowerShell/Modules/UnifiedContactsPS"
+    Import-Module "$HOME/.local/share/powershell/Modules/UnifiedContactsPS" -Force
     ```
 
 ## Troubleshooting
 - Ensure the folder name matches the module manifest's ModuleToProcess/RootModule entry.
 - Confirm the .psd1 has valid ModuleVersion and PowerShellVersion requirements.
-- If Import-Module fails, check that files are readable under $HOME in Cloud Shell.
+- If Import-Module fails, check that the files are readable under `$HOME/.local/share/powershell/Modules/UnifiedContactsPS` and that `$env:PSModulePath` contains `$HOME/.local/share/powershell/Modules`.
+- If commands fail with missing `*-AzTableRow` cmdlets, make sure the `AzTable` module is installed (`Install-Module AzTable`).
 
-Place this file in your wiki or documentation folder; once the zip is uploaded to Cloud Shell's $HOME/Documents/PowerShell/Modules path the module is ready to import whenever you open the Azure Portal PowerShell
+Once the zip has been extracted to Cloud Shell's `$HOME/.local/share/powershell/Modules` path, the module is ready to import whenever you open the Azure Portal PowerShell.
 
 ## Use the module for installation
 
