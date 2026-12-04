@@ -6,26 +6,26 @@
 
 1.  **Search** for the Unified Contacts Backend **App Registration**
 
-<img alt="Azure Portal with the Unified Contacts AppRegistrations" src="https://github.com/user-attachments/assets/3e448b4e-9061-4f48-b974-7fd32064f28a" />
+<img alt="Azure Portal with the Unified Contacts AppRegistrations" src="images/advanced-configuration-01.png" />
 
 
 2.  **Open** the App Registration and click on the link to the linked **Enterprise App**
 
 
-<img alt="" src="https://github.com/user-attachments/assets/7e2de012-8797-45eb-9ec4-c8d246adb5d5"/>
+<img alt="" src="images/advanced-configuration-02.webp"/>
 
 3.  Under **Properties** enable the setting "Assignement required?" and click "Save"
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FvD2SfHMuPp7gNFxscRIf%2Fimage](https://github.com/user-attachments/assets/08d06f43-1c19-4cf0-baea-811d80879714)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FvD2SfHMuPp7gNFxscRIf%2Fimage](images/advanced-configuration-03.webp)
 
 
 4.  You can now add users and groups that shall receive access to the Unified Contacts Backend via the "Users and groups" section
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FNdgj0QYBrab3qvAOrOUP%2Fimage](https://github.com/user-attachments/assets/789465cf-0e89-4179-941a-0da2aa3599b2)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FNdgj0QYBrab3qvAOrOUP%2Fimage](images/advanced-configuration-04.webp)
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2Ff9HoDySRvp8eGWdtyRnT%2Fimage](https://github.com/user-attachments/assets/10baa34e-4787-44f3-9b6d-d060b1d302b2)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2Ff9HoDySRvp8eGWdtyRnT%2Fimage](images/advanced-configuration-05.webp)
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FN4vQ4w5vAeCVCHlpsIAc%2Fimage](https://github.com/user-attachments/assets/cf155826-5995-482e-b0e9-b1be751b1049)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FN4vQ4w5vAeCVCHlpsIAc%2Fimage](images/advanced-configuration-06.webp)
 
 # Custom Domain
 
@@ -47,7 +47,7 @@ If you want to create your own custom domain for your Unified Contacts **App Ser
   * Subdomain: Set your preferred subdomain
 * Click "Add"
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces2Fuploads2Fimage](https://github.com/user-attachments/assets/220ae845-166f-45d1-9f82-5e3acb08c532)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces2Fuploads2Fimage](images/advanced-configuration-07.png)
 
 
 By clicking on add, the custom domain and the SSL Managed Certificate will be created and bound automatically.
@@ -66,7 +66,7 @@ By clicking on add, the custom domain and the SSL Managed Certificate will be cr
 * Register the displayed CNAME or TXT record mapping with your DNS provider. Once this is done, click "Validate".
 * Click "Add" when the validation is successful.
 
-<img alt="image" src="https://github.com/user-attachments/assets/3c50d742-2fe1-438a-98aa-f5ef077d6ac6" />
+<img alt="image" src="images/advanced-configuration-08.png" />
 
 
 > [!NOTE]
@@ -83,22 +83,22 @@ The **App Registrations** that were created during the [post-deployment](../depl
 * Navigate to **Azure AD**, "Manage" --> "App registrations"
 *   Locate the **two** **App registrations** that were created during the deployment of Unified Contacts. You assigned the name in the [first step of the deployment](../deployment/getting-started/unified-contacts-pro.md#step-1-deploy-unified-contacts-pro-base-services).\
 
-<img alt="permissions_01" src="https://github.com/user-attachments/assets/9bd3b1cf-b591-45cd-ad67-c19fb03303ea" />
+<img alt="permissions_01" src="images/advanced-configuration-09.png" />
 
 * First, click on the "admin" **App registration** and navigate to "Manage" --> "Authentication".
   *   Under the "Redirect URLs", add your custom domain and click "Save"\
 
    
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FNYsJeQ6TLPDmjucP3ySL%2Fimage](https://github.com/user-attachments/assets/997f3005-7652-4fa7-8a80-eb8ac6614c55)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FNYsJeQ6TLPDmjucP3ySL%2Fimage](images/advanced-configuration-10.webp)
 
 * Next, go the the "teams" **App registration** and navigate to "Manage" --> "Authentication".
   *   Under the "Redirect URLs", add your custom domain and click "Save"\
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2Fc4HSKY28kdru5jlQGkdq%2Fimage](https://github.com/user-attachments/assets/03b3e81e-fd3e-4fd8-b0ce-239088092e3f)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2Fc4HSKY28kdru5jlQGkdq%2Fimage](images/advanced-configuration-11.webp)
 
   *   Next, navigate to "Manage" --> "Expose API" and update the "Application ID URI" with your custom domain.\
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FsM1MQ1eua12dVoCVF6gV%2Fimage" src="https://github.com/user-attachments/assets/739063f1-b7ce-4815-b89b-f3717140b060" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FsM1MQ1eua12dVoCVF6gV%2Fimage" src="images/advanced-configuration-12.png" />
 
 The configuration of the custom domain is complete.
 
@@ -127,7 +127,7 @@ Per default the SBC Lookup Endpoint is **disabled**. To enable it open the Unifi
 
 Per default the SBC Lookup Endpoint is **disabled**. To enable it open the Unified Contacts Admin portal at the root page. Navigate to **Settings** **> SBC Lookup** and enable the **SBC Lookup Endpoint**.
 
-![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FgWiqg8fPhamzB57cJWDL%2Fimage](https://github.com/user-attachments/assets/a6baea52-8966-4685-aedd-eb6b774b14f8)
+![https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FgWiqg8fPhamzB57cJWDL%2Fimage](images/advanced-configuration-13.webp)
 
 
 #### Configure IP Authentication
@@ -140,13 +140,13 @@ Per default the SBC Lookup Endpoint is **disabled**. To enable it open the Unifi
 To allow access to the Endpoint you can specify an allow-list of IP addresses that are allowed to access the Endpoint. You can add any valid IPv4 or IPv6 address. Add it by entering the address into the input field and click on the **+** Button.
 
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FETgAW3NxigVhifULimj4%2Fimage" src="https://github.com/user-attachments/assets/683bebe4-e84f-4a82-964f-6d883bc27068" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FETgAW3NxigVhifULimj4%2Fimage" src="images/advanced-configuration-14.png" />
 
 
 To delete an IP address from the allow-list click on the trash bin symbol.
 
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FFALsZYEbOhZPJ2vl3LGv%2Fimage" src="https://github.com/user-attachments/assets/71288c2f-61c8-440d-a90f-84a4c98bdc85" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FFALsZYEbOhZPJ2vl3LGv%2Fimage" src="images/advanced-configuration-15.png" />
 
 
 
@@ -159,7 +159,7 @@ To delete an IP address from the allow-list click on the trash bin symbol.
 
 As most SBCs don't support modern Authentication the SBC Lookup endpoint uses Basic Auth for Authenticating requests. To use the Endpoint you have to set a username and password. Those are the credentials you will also have to enter in your SBC.
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FyOXr0lCZPw1yiNRkCgJm%2Fimage" src="https://github.com/user-attachments/assets/5ddad1a3-818b-49a9-a75a-f82dd3cf0ad8" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FyOXr0lCZPw1yiNRkCgJm%2Fimage" src="images/advanced-configuration-16.png" />
 
 
 > [!NOTE]
@@ -182,7 +182,7 @@ Usage Type is General and Path must be /api/v1/sbclookup/phone.\
 You need to specify a TLS Context as the connection will be secured, we recommend to use the same TLS Context you use for your connection to MS Teams.\
 Username and password are those you defined earlier in the section above in the Unified Contacts Portal.&#x20;
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FUKgQbMSi1O4kxjepXV5v%2FRemoteWebServices" src="https://github.com/user-attachments/assets/c99bc426-b294-459b-b19e-9489c41924fa" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FUKgQbMSi1O4kxjepXV5v%2FRemoteWebServices" src="images/advanced-configuration-17.png" />
 
 
 Next step is to define the HTTP Remote Host on the same screen, just click the blue link below password.
@@ -190,13 +190,13 @@ Next step is to define the HTTP Remote Host on the same screen, just click the b
 The value for Address you can copy from your Unified Contacts Portal website. Here we need to enter the App Service URL, the Port should be changed to 443 and Transport Type to HTTPS.\
 As Interface select the one you want to use and from which you specified the public IP address in Unified Contacts Portal.
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2F3WBTn2TGAXnzsJGgUlLU%2FHttpRemoteHosts" src="https://github.com/user-attachments/assets/4a072914-f710-4bc2-a3d0-240d870759ab" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2F3WBTn2TGAXnzsJGgUlLU%2FHttpRemoteHosts" src="images/advanced-configuration-18.png" />
 
 
 To get information of the Web Services you might want to enable logging on the SBC. This can be done in Setup -> IP Network -> Web Services -> Web Services Settings. Just modify the Debug Level to Detailed
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/af597c57-61d9-439e-b9a5-b52b5ce03bfb" />
+<img alt="image" src="images/advanced-configuration-19.png" />
 
 
 Finally, you need a Call Setup Rule which queries the database on an incoming call.\
@@ -207,7 +207,7 @@ Next a condition is required to make sure that messages are manipulated only whe
 As an action we're going to modify Param.Call.Src.Name with the body of the 200 OK message received. So Action Value is HTTP.Response.Body
 
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FHl4HqKbZaxa0rDiPTcCB%2FCallSetupRule" src="https://github.com/user-attachments/assets/221c445f-d745-46fb-830d-4ff582dfe389" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2FHl4HqKbZaxa0rDiPTcCB%2FCallSetupRule" src="images/advanced-configuration-20.png" />
 
 
 This CSR must be added to any IP Group on which you want to run the Reverse Name Lookup. Likely on every PSTN SIP Trunk IP Group.
@@ -240,7 +240,7 @@ This article describes how to create a new SharePoint Online list and assign the
 
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/abf525bf-e927-4cdb-8abe-65c9b32dbfdc" />
+<img alt="image" src="images/advanced-configuration-21.png" />
 
 
 * Select "Custom List"
@@ -256,8 +256,7 @@ Therefore, add the **Contact** content type and remove the default content type 
 *   Open list settings by clicking "Settings" --> "List settings"\
 
 
-    <figure><img src="../../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
-<img alt="image" src="https://github.com/user-attachments/assets/4608c530-7062-4454-9bcb-a6239e56b928" />
+<img alt="image" src="images/advanced-configuration-22.png" />
 
 
 * Open "Advanced settings"
@@ -266,7 +265,7 @@ Therefore, add the **Contact** content type and remove the default content type 
 *   Click "Add from existing site content types"\
 
 
-<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2F1HhVXgRfSWgeuJ4LGvnR%2Fimage" src="https://github.com/user-attachments/assets/48d17dcb-de6d-4dc4-9bff-8e326758e701" />
+<img alt="https___files gitbook com_v0_b_gitbook-x-prod appspot com_o_spaces%2F-MQCiQ0bPFDLQyAa7YAa%2Fuploads%2F1HhVXgRfSWgeuJ4LGvnR%2Fimage" src="images/advanced-configuration-23.png" />
 
 
 * Add "Contact" and save the changes by clicking "OK"
@@ -324,15 +323,15 @@ Database Contacts are stored in the `UnifiedContactsCustom.Contacts` Table. You 
 * To set up a connection between a **Data Source** and the **Azure Data Factory**, please log in to **Azure Portal**, navigate to the **Resource group** of Unified Contacts and **create a new resource** by clicking "+ Create" and subsequently searching for **Azure Data Factory**.
 * This will take you through the steps to create a Data Factory
 
-<img alt="image" src="https://github.com/user-attachments/assets/ee04c7c7-7d84-492b-a8f1-9e6e64d42d56" />
+<img alt="image" src="images/advanced-configuration-24.png" />
 
 * When the deployment has completed successfully, a confirmation screen will be displayed
 
-<img alt="image" src="https://github.com/user-attachments/assets/e3f822fb-88cb-44de-9516-05b53e2a1f4f" />
+<img alt="image" src="images/advanced-configuration-25.png" />
 
 * Clicking on "Go to Resource" will bring you to the Azure Data Studio Launch Page
 
-<img alt="image" src="https://github.com/user-attachments/assets/00a67943-06b8-4b72-9b32-a5bca5f97c09" />
+<img alt="image" src="images/advanced-configuration-26.png" />
 
 * Click "Launch Studio" to begin the data source configuration
 * In the next step, we need to ingest (collect) the data from our external source that we want to use in the Data Factory
@@ -342,39 +341,39 @@ Database Contacts are stored in the `UnifiedContactsCustom.Contacts` Table. You 
 
 
 * Click on "Ingest" to begin the configuration\
-<img alt="image" src="https://github.com/user-attachments/assets/73623245-ba7c-4d60-b5d1-6a96ac4fd28b" />
+<img alt="image" src="images/advanced-configuration-27.png" />
 
 * Select **Built-In copy task** and **Schedule**. Normally, a daily ingestion is sufficient but it can be configured to run more frequently if required.
 
-<img alt="image" src="https://github.com/user-attachments/assets/4ef4a1a2-528c-492b-b249-bec6c6221ec0" />
+<img alt="image" src="images/advanced-configuration-28.png" />
 
 * In the **Source Screen**, select the data source that you want to use and then click "New connection"
 * In this example, we are ingesting data from a **Dynamics Business Central Instance** and are going to connect via HTTP to it.
 
-<img alt="image" src="https://github.com/user-attachments/assets/67372a44-2cca-4999-a48a-eb3653449430" />
+<img alt="image" src="images/advanced-configuration-29.png" />
 
 * Under the **Source data store**, select **HTTP**
 
-<img alt="image" src="https://github.com/user-attachments/assets/19de7d9c-4579-4610-9877-97616e09354f" />
+<img alt="image" src="images/advanced-configuration-30.png" />
 
 * In the next screen, enter a connection **Name**, the **Base URL** and chosen **Connection method**. Then click "Next".
 
-<img alt="image" src="https://github.com/user-attachments/assets/0a4216be-1455-4e0c-b034-14fb92577080" />
+<img alt="image" src="images/advanced-configuration-31.png" />
 
 * In the following screen, all defaults can be accepted
 
-<img alt="image" src="https://github.com/user-attachments/assets/f57b2f12-3bf3-441f-ad35-d70e70631459" />
+<img alt="image" src="images/advanced-configuration-32.png" />
 
 * Next, we need to provide the details of the database where the data collected from our Data Source will be stored. This database is created as part of the Unified Contacts installation (**UC Database**).
 * If you did not choose a custom naming when installing Unified Contacts the DB-Server is called `db-uc-` followed by 13 digits and numbers and the DB itself `sql-db` by default.&#x20;
 * By choosing the **Account Selection Method** "From Azure Subscription" the database details will be retrieved automatically.
 
-<img alt="image" src="https://github.com/user-attachments/assets/fcc2ba13-d34b-4d3e-8fca-6e6ba43af837" />
+<img alt="image" src="images/advanced-configuration-33.png" />
 
 * Once you have entered all the data, click "Apply"
 * Then confirm the **File format settings** for your data source
 
-<img alt="image" src="https://github.com/user-attachments/assets/89edadc5-8335-4fa7-b7e0-40c41fd1eac5" />
+<img alt="image" src="images/advanced-configuration-34.png" />
 
 * Configure the **Source -> Destination** mappings
 
@@ -384,16 +383,16 @@ Database Contacts are stored in the `UnifiedContactsCustom.Contacts` Table. You 
 > In the case of fields that are too long consider editing the data in your source (query) or adding a Data Flow activity to transform it into a valid form (i. e. shortening the text and adding "..." at the end.)
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/60302a40-9294-49e2-9e79-a98a9c1ca916" />
+<img alt="image" src="images/advanced-configuration-35.png" />
 
 * Finally, configure the settings for the **copy data task**
 * Under **Fault tolerance**, choose the required level
 
-<img alt="image" src="https://github.com/user-attachments/assets/1dde6f7f-28b9-4b58-825d-ab5b1d7a1c39" />
+<img alt="image" src="images/advanced-configuration-36.png" />
 
 * Once you have completed the final step, the Data Factory can be deployed
 
-<img alt="image" src="https://github.com/user-attachments/assets/feae6b98-c2c3-4806-817e-da55e6101538" />
+<img alt="image" src="images/advanced-configuration-37.png" />
 
 ## CRUD operations with REST API
 
@@ -419,19 +418,19 @@ To access the API endpoints you need to acquire a **Bearer token**. The API uses
     `admin-app-reg-uc-<13 random alphanumeric characters>`\
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/5c555165-523d-4808-9096-a298cde7d67a" />
+<img alt="image" src="images/advanced-configuration-38.png" />
 
 3.  Select **Application permissions** on the top and activate the checkbox next to **Contacts.Database.ReadWrite.All.** Finalize the assignment by clicking  "Add permissions" on the bottom.\
 
 
     
-<img alt="image" src="https://github.com/user-attachments/assets/970822d3-7951-4392-8ab9-62b50dc64737" />
+<img alt="image" src="images/advanced-configuration-39.png" />
 
 4.  A Cloud Application-, Application-, or Global-Admin now has to **Grant admin consent** for the tenant. This is done by clicking the **Grant admin consent for \<Tenant>** button and confirming the action by clicking on **Yes**.\
 
 
     
-<img alt="image" src="https://github.com/user-attachments/assets/520cf325-2d09-43fa-a15a-ea3b278f06fb" />
+<img alt="image" src="images/advanced-configuration-40.png" />
 
 5. After the Admin consent is granted the AppRegistration is ready for usage.
 
@@ -448,31 +447,31 @@ In the following example we will configure **Postman** to acquire a valid token 
 1.  Open the AppRegistration [from before](crud-operations-with-rest-api.md#permission-setup). Navigate to **Certificates & secrets > Client secrets > New client secret**. Set a description and configure the **Expiry date** (max. 2 years). Finalize the process by clicking "Add".\
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/90e9ba87-8a94-4e31-9e76-a8eb67cb61f0" />
+<img alt="image" src="images/advanced-configuration-41.png" />
 
 2.  Copy and store the freshly generated client secret somewhere secure (e.g. a credential manager). **NOTE:** Once you leave this page you will only be able to see a censored shortened version of the secret. So if you do not store the secret properly and forget it you'll need to create a new one\
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/50939eed-42e7-4329-a105-8539e4378cef" />
+<img alt="image" src="images/advanced-configuration-42.png" />
 
 3.  Navigate to the **Overview** tab of the **AppRegistration**. Copy the **ClientId** for later use. Click on **Endpoints** and copy the **OAuth 2.0 token endpoint (v2)** for later use.\
 
-<img alt="image" src="https://github.com/user-attachments/assets/09b9ddd7-4eab-480e-af1b-49de1b94be5b" />
+<img alt="image" src="images/advanced-configuration-43.png" />
 
 4.  Navigate to **API permissions** select the **Contacts.Database.ReadWrite.All** permission and Copy the **scope** for later use.\
 
 
-<img alt="image" src="https://github.com/user-attachments/assets/87c349b5-a7fd-4775-bffa-101c3b7160ef" />
+<img alt="image" src="images/advanced-configuration-44.png" />
 
 5.  Create a new **Postman Collection** and navigate to the Authentication tab. There select **OAuth 2.0** as **Type**\
 
-<img alt="image" src="https://github.com/user-attachments/assets/5f7f4585-1be6-48de-a495-03fe341f0837" />
+<img alt="image" src="images/advanced-configuration-45.png" />
 
 6.  Fill out the **Configure new token** category\
 
 
     
-<img alt="image" src="https://github.com/user-attachments/assets/2b664aed-0129-44a5-b41e-acfa66d36e9d" />
+<img alt="image" src="images/advanced-configuration-46.png" />
 
     * **Token Name**: Any custom Name
     * **Grant Type**: Client Credentials
@@ -484,11 +483,11 @@ In the following example we will configure **Postman** to acquire a valid token 
 7.  Your result should look something like this:
 
     
-<img alt="image" src="https://github.com/user-attachments/assets/44911dab-17b1-4af6-9120-7878df006da6" />
+<img alt="image" src="images/advanced-configuration-47.png" />
 
 8.  If you have configured everything correctly, you can now scroll to the bottom and click on "Get New Access Token" to acquire a new access token. All requests within the **Collection** can now be authenticated with that token.
 
-<img alt="image" src="https://github.com/user-attachments/assets/a69c2e48-e28d-4db3-93dd-5d7f09f097b2" />
+<img alt="image" src="images/advanced-configuration-48.png" />
 
 #### API Documentation
 

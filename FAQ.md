@@ -34,7 +34,7 @@ With click-to-dial you can call any phone number stored in your personal contact
 
 In case you see the below error message after attempting to initiate a PSTN call from Unified Contacts, your user account is probably not enabled for the Microsoft Teams Phone System. Please contact your administrator for details.
 
-<img width="860" height="448" alt="image" src="https://github.com/user-attachments/assets/13b48d69-b7df-4942-a06f-d4d34441dc77" />
+<img width="860" height="448" alt="image" src="images/faq-01.png" />
 
 ## Does Unified Contacts work on mobile devices?
 
